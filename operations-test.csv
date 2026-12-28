@@ -1,0 +1,6 @@
+user_id,action,file_size,timestamp
+1001,upload,abc,2026-12-01T10:00:00Z
+1002,download,1024,2026-12-01T10:05:00Z
+1001,download,512,2026-12-01T10:10:00Z
+1003,upload,4096,2026-12-01T10:15:00Z
+1002,upload,abc,not-a-time
